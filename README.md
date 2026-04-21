@@ -11,6 +11,7 @@ using Python and Power BI. Built using the Telco Customer Churn dataset.
 - VS Code
 
 ## Project Structure
+```
 churn-analystics/
 ├── data/
 │   ├── raw/                          # Original dataset
@@ -21,7 +22,7 @@ churn-analystics/
 │   └── churn_dashboard.pbix          # Power BI dashboard
 ├── images/                           # Screenshots
 └── README.md
-
+```
 ## Key Steps
 1. Data Cleaning - handled missing values, encoded categoricals
 2. EDA - analyzed churn patterns across contract, tenure, charges
